@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Navigation Bar</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  .navbar {
+    background: #0d3b66;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+  }
+  .navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .logo {
+    font-weight: bold;
+    font-size: 20px;
+    color: #ffd166;
+    user-select: none;
+    padding: 14px 0;
+    cursor: pointer;
+  }
+  .navbar-left a, .navbar .right {
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  /* Hover effect on left links: yellow background and dark text */
+  .navbar-left a:hover {
+    background: #ffd166;
+    color: #0d3b66;
+  }
+  /* Login link hover stays blue */
+  .navbar .right:hover {
+    background: #145da0;
+  }
+  .navbar-left input[type="text"] {
+    padding: 7px 10px;
+    border: none;
+    border-radius: 3px;
+    font-size: 14px;
+    outline: none;
+    margin-left: 10px;
+  }
+  .navbar-left button {
+    background: #28a745;
+    border: none;
+    color: #fff;
+    padding: 8px 14px;
+    font-size: 14px;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  .navbar-left button:hover {
+    background: #218838;
+  }
+</style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-left">
+      <div class="logo">Bytexl</div>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+      <input type="text" placeholder="Search..." />
+      <button>Search</button>
+    </div>
+    <a href="#" class="right">Login</a>
+  </nav>
+</body>
+</html>
